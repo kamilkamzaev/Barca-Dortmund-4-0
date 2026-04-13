@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Newsletter</title>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-[#2d2f48] p-4">
+
+  <div class="bg-white rounded-2xl overflow-hidden flex flex-col-reverse md:flex-row w-full max-w-[700px]">
+
+
+    <div class="p-6 sm:p-8 flex flex-col justify-center flex-1">
+
+      <h1 class="text-4xl font-bold text-[#242742]">
+        Stay updated!
+      </h1>
+
+      <p class="mt-4 text-gray-600 leading-6">
+        Join 60,000+ product managers receiving monthly updates on:
+      </p>
+
+
+      <div class="mt-5 space-y-3">
+        <div class="flex items-start gap-3">
+          <img src="./icon-list.svg" alt="">
+          <p>Product discovery and building what matters</p>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <img src="./icon-list.svg" alt="">
+          <p>Measuring to ensure updates are a success</p>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <img src="./icon-list.svg" alt="">
+          <p>And much more!</p>
+        </div>
+      </div>
+
+
+      <div class="mt-6">
+        <p class="text-sm font-semibold text-[#242742]">
+          Email address
+        </p>
+        <input
+          class="w-full border border-gray-300 p-3 rounded-lg mt-2 outline-none focus:border-[#242742]"
+          placeholder="email@company.com"
+        >
+      </div>
+
+
+      <button class="bg-[#242742] hover:bg-[#36384d] transition text-white mt-4 p-3 rounded-lg font-semibold">
+        Subscribe to monthly newsletter
+      </button>
+    </div>
+
+    <div class="md:w-[380px]">
+      <img 
+        src="./illustration-sign-up-desktop.svg"
+        class="w-full h-full object-cover"
+        alt="Newsletter illustration"
+       >
+    </div>
+
+  </div>
+
+</body>
+</html>
